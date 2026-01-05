@@ -5,6 +5,6 @@ public class P2_main {
 		Editable a = new String2("abc");
 		a.addPrefix("123");
 		a.addPostfix("!");
-		System.out.println(a.toString());
+		System.out.println(a);
 	}
 }

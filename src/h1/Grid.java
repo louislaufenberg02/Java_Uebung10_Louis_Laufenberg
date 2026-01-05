@@ -7,8 +7,8 @@ public class Grid {
 		gridArray = new Cell[gridRows][gridCols];
 		cellGridCreation(cells);
 		
-		for(int zeile = 0; zeile < gridArray.length; zeile++) {
-			for(int spalte = 0; spalte < gridArray[0].length; spalte++) {
+		for(int zeile = 0; zeile < gridRows; zeile++) {
+			for(int spalte = 0; spalte < gridCols; spalte++) {
 				gridArray[zeile][spalte].countLivingNeighbors(gridArray);
 			}
 		}

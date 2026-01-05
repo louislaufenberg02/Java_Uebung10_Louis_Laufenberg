@@ -7,12 +7,12 @@ public class Cell {
 	private int numLivingNeighbors;
 	private boolean isAliveNextGen;
 	
-	Cell(int indexRow, int indexCol, boolean alive) { //Konstruktor 1
+	public Cell(int indexRow, int indexCol, boolean alive) { //Konstruktor 1
 		this.indexRow = indexRow;
 		this.indexCol = indexCol;
 		this.alive = alive;
 	}
-	Cell(int indexRow, int indexCol) { //Konstruktor 2
+	public Cell(int indexRow, int indexCol) { //Konstruktor 2
 		this.indexRow = indexRow;
 		this.indexCol = indexCol;
 	}
@@ -48,7 +48,7 @@ public class Cell {
 		if(!alive && numLivingNeighbors == 3) { //Fortpflanzung
 			this.setAliveNextGen(true);
 		}
-		if(alive && (this.getNumLivingNeighbors() == 3 || numLivingNeighbors == 2)) { //Überleben
+		if(alive && (numLivingNeighbors == 3 || numLivingNeighbors == 2)) { //Überleben
 			this.setAliveNextGen(true);
 		}
 	}

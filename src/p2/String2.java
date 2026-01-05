@@ -17,5 +17,5 @@ public class String2 implements Editable {
 	
 	public String toString() {
 		return meinString;
-	}
+	} 
 }
